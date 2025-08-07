@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://lbiiif.riksarkivet.se/collection/mpo/övrigt",
+  "type": "Collection",
+  "label": {
+    "sv": [
+      "Medeltida pergamentomslag - Övrigt"
+    ]
+  },
+  "items": [
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000168/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000191/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004171/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005261/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005306/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006562/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007574/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007728/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008323/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008487/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009059/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009839/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010487/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011453/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011469/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011475/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011509/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011555/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011585/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1022058/manifest",
+      "type": "Manifest"
+    }
+  ]
+}

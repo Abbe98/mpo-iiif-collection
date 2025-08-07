@@ -1,0 +1,52 @@
+{
+  "@context": [
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "id": "https://lbiiif.riksarkivet.se/collection/mpo",
+  "type": "Collection",
+  "label": {
+    "sv": [
+      "Medeltida pergamentomslag"
+    ],
+    "en": [
+      "Medieval Parchment Covers"
+    ]
+  },
+  "items": [
+    {
+      "id": "https://lbiiif.riksarkivet.se/collection/mpo/bib",
+      "type": "Collection",
+      "label": {"sv":["Bib"]}
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/collection/mpo/hag",
+      "type": "Collection",
+      "label": {"sv":["Hag"]}
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/collection/mpo/jur",
+      "type": "Collection",
+      "label": {"sv":["Jur"]}
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/collection/mpo/lit",
+      "type": "Collection",
+      "label": {"sv":["Lit"]}
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/collection/mpo/theol",
+      "type": "Collection",
+      "label": {"sv":["Theol"]}
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/collection/mpo/varia",
+      "type": "Collection",
+      "label": {"sv":["Varia"]}
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/collection/mpo/ovrigt",
+      "type": "Collection",
+      "label": {"sv":["Övrigt"]}
+    }
+  ]
+}

@@ -1,0 +1,3080 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://lbiiif.riksarkivet.se/collection/mpo/bib",
+  "type": "Collection",
+  "label": {
+    "sv": [
+      "Medeltida pergamentomslag - Bib"
+    ]
+  },
+  "items": [
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000013/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000037/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000059/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000069/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000108/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000112/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000114/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000116/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000117/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000118/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000119/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000120/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000121/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000123/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000124/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000130/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000131/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000132/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000133/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000152/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000153/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000154/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000155/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000161/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000184/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000287/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000288/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000316/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000334/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000335/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000343/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000352/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000354/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000377/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000379/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000393/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000425/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000437/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000454/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000460/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000468/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000469/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000500/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000501/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000502/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000513/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000515/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000518/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000523/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000543/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000547/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000548/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000549/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000550/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000554/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000555/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000558/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000562/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000574/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000594/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000624/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000640/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000682/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000716/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000717/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000724/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000725/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000726/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000737/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000738/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000875/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000938/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000974/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1000975/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001003/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001018/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001019/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001022/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001029/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001041/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001068/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001069/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001070/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001071/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001072/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001073/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001074/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001134/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001179/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001183/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001348/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001366/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001377/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001378/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001388/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001411/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001412/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001425/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001426/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001436/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001483/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001484/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001509/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001510/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001516/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001518/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001553/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001612/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001627/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001635/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001668/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001692/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001693/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001710/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001734/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001793/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001826/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001852/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1001855/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002010/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002154/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002180/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002181/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002193/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002205/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002206/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002220/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002351/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002356/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002367/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002372/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002449/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002464/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002470/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002473/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002490/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002508/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002522/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002533/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002584/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002607/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002634/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002635/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002647/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002653/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002725/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002741/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002753/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002768/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002800/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002802/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002832/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002837/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002841/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002843/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002855/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002917/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002934/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002939/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1002941/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003025/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003040/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003101/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003103/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003104/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003105/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003106/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003107/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003108/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003109/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003111/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003112/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003114/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003115/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003116/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003118/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003119/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003124/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003129/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003138/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003153/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003203/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003210/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003213/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003217/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003227/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003230/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003244/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003245/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003252/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003261/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003294/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003295/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003296/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003297/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003317/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003318/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003333/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003340/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003352/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003353/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003384/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003416/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003420/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003422/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003462/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003465/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003482/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003483/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003497/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003564/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003576/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003599/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003601/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003632/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003653/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003675/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003679/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003682/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003713/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003827/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003890/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003900/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003906/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003916/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003929/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003932/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003935/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003953/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003954/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003956/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003959/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1003960/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004002/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004053/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004059/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004081/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004095/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004102/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004108/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004130/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004131/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004166/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004177/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004224/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004225/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004237/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004271/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004292/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004320/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004329/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004338/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004340/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004370/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004371/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004378/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004379/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004380/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004394/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004408/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004409/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004413/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004437/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004517/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004536/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004599/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004662/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004751/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004856/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004858/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004875/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004882/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004887/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004912/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004944/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004949/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004954/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004955/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004959/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004981/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1004985/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005002/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005003/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005014/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005015/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005026/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005032/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005033/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005041/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005044/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005047/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005129/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005165/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005208/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005222/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005344/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005525/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005534/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005535/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005538/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005550/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005588/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005596/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005607/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005608/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005637/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005687/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005757/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005806/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005845/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005867/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005869/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005876/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005888/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005891/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005901/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005910/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005920/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005925/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005926/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005934/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005950/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1005954/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006015/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006016/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006017/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006024/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006025/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006026/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006027/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006042/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006054/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006068/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006076/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006298/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006340/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006367/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006390/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006441/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006492/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006493/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006633/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006698/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006700/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006771/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1006918/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007157/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007219/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007220/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007221/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007244/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007270/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007277/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007290/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007295/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007296/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007302/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007303/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007311/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007312/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007313/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007315/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007317/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007319/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007320/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007321/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007322/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007323/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007330/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007348/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007405/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007414/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007415/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007420/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007482/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007515/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007516/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007558/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007593/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007603/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007604/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007614/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007619/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007624/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007627/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007637/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007746/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007755/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007762/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007788/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007801/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007810/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007815/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007820/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007821/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007831/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007840/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007860/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007875/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007934/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007954/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007966/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1007973/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008006/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008009/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008021/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008028/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008058/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008059/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008067/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008068/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008069/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008070/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008071/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008074/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008080/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008089/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008090/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008093/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008096/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008097/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008098/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008099/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008100/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008101/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008102/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008103/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008105/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008106/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008108/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008109/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008111/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008114/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008115/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008116/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008117/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008118/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008120/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008122/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008125/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008129/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008130/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008132/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008134/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008137/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008138/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008143/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008145/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008147/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008162/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008169/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008171/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008177/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008181/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008183/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008186/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008189/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008190/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008195/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008207/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008208/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008209/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008210/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008211/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008212/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008216/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008227/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008228/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008229/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008239/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008241/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008243/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008245/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008250/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008252/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008263/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008265/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008329/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008360/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008391/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008430/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008431/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008470/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008488/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008489/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008492/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008574/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008575/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008578/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008594/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008601/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008607/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008610/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008613/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008624/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008626/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008637/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008642/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008650/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008664/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008665/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008680/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008684/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008686/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008688/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008697/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008706/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008720/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008721/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008726/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008727/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008729/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008730/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008732/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008739/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008765/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008766/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008767/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008806/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008819/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008833/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008866/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008910/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008923/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008956/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008960/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008966/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1008998/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009001/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009034/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009124/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009127/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009128/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009139/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009141/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009167/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009186/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009201/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009222/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009225/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009268/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009303/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009326/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009329/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009342/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009369/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009393/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009433/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009440/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009442/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009444/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009448/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009455/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009480/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009492/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009494/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009501/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009533/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009537/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009542/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009548/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009584/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009595/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009648/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009657/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009662/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009692/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009716/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009729/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009742/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009766/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009771/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009772/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009775/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009779/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009780/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009788/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009793/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009801/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009802/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009843/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009844/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009857/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009884/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009885/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009889/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009948/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009989/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1009990/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010023/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010055/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010056/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010072/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010073/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010079/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010113/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010152/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010199/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010207/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010208/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010212/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010213/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010215/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010250/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010335/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010361/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010379/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010385/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010430/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010431/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010445/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010475/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010480/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010490/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010496/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010512/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010515/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010523/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010532/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010540/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010597/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010621/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010654/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010670/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010674/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010676/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010696/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010705/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010707/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010713/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010721/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010724/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010726/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010738/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010764/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010770/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010783/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010797/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010821/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010852/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010864/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010868/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010875/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010879/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010886/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010892/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010894/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010908/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010923/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010924/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010996/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1010999/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011007/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011041/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011059/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011073/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011075/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011077/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011083/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011118/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011119/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011178/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011218/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011221/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011222/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011223/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011228/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011241/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011246/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011282/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011310/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011312/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011315/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011368/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011373/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011482/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011492/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011499/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011531/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011591/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011626/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011649/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011651/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011663/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011677/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011682/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011700/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011704/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011721/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011723/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1011729/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1020951/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1020989/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1020990/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1020993/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021005/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021008/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021011/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021032/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021035/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021038/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021048/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021050/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021052/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021054/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021055/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021056/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021057/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021058/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021059/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021078/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021079/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021080/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021082/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021083/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021084/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021086/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021089/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021092/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021093/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021095/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021096/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021097/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021099/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021100/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021101/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021104/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021105/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021108/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021109/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021110/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021111/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021112/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021113/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021114/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021115/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021116/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021117/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021118/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021120/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021123/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021124/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021125/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021126/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021127/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021128/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021129/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021130/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021140/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021142/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021144/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021148/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021151/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021152/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021153/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021154/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021155/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021157/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021180/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021184/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021188/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021211/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021215/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021219/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021230/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021231/manifest",
+      "type": "Manifest"
+    },
+    {
+      "id": "https://lbiiif.riksarkivet.se/arkis!R1021236/manifest",
+      "type": "Manifest"
+    }
+  ]
+}
